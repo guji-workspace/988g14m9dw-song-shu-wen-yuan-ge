@@ -1,0 +1,11 @@
+# 《宋書》文淵閣本第 20 册：Commons 文淵閣四庫全書 0258冊.djvu 第 363–413 页，一页拆四个半叶，共 200 页。
+id: "20"
+title: 宋書 第20册
+raw_dir: data_full/20
+raw_pattern: "{page}.png"
+cv_version: "0.10.31"
+dev_set: [29, 57, 86, 114, 143, 171]
+notes: "开书体检（2026-12-04）初稿；先行册待定。"
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl
