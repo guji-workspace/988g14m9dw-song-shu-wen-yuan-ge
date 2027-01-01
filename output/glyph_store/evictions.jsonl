@@ -1,0 +1,3 @@
+{"at": "2026-12-28T17:42:07+00:00", "char": "陀", "instance_id": "v2:02:102:7:18", "reason": "dup:song-shift-1228:dup-of:v2:02:102:7:19"}
+{"at": "2026-12-28T17:42:07+00:00", "char": "䫫", "instance_id": "v2:04:112:7:19", "reason": "dup:song-shift-1228:dup-of:v2:04:112:7:18"}
+{"at": "2026-12-28T17:41:43+00:00", "char": "糜", "instance_id": "v2:06:78:1:20", "reason": "rekey:song-shift-1228:song_shift.tsv:rekey->v2:06:78:1:21"}

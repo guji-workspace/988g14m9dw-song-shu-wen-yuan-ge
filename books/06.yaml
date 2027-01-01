@@ -1,0 +1,15 @@
+# 《宋書》文淵閣本第 6 册：Commons 文淵閣四庫全書 0257冊.djvu 第 288–348 页，一页拆四个半叶，共 243 页。
+id: "06"
+title: 宋書 第6册
+raw_dir: data_full/06
+raw_pattern: "{page}.png"
+cv_version: "0.12.48"
+corpus: 2
+dev_set: [35, 69, 104, 139, 174, 208]
+notes: "开书体检（2026-12-04）初稿；先行册待定。"
+# 无整理本对应半叶的单页（校官名页、卷首题名页等），同汉书册1 p1 写 cover
+page_kinds:
+  cover: [81]
+params:
+  row_segment:
+    layout_prior: corpus/daizhige/layout_slots.jsonl

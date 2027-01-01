@@ -1,0 +1,20 @@
+{
+ "corpus_version": 1,
+ "created": "2026-12-04",
+ "built_with": {
+  "cv_version": "0.10.31",
+  "cv_commit": ""
+ },
+ "note": "",
+ "base": 37,
+ "items": [
+  {
+   "group": "reference",
+   "root": "ws",
+   "path": "corpus/song_wyg_daizhige.txt",
+   "size": 2746591,
+   "sha256": "7f29f3452f9d07cbc1354bab705e596582b2f7c01d2bc88ec217554665e5f639",
+   "store": "r2"
+  }
+ ]
+}
